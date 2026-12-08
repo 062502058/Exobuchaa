@@ -1,0 +1,62 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Keranjang belanja Exobucha: periksa pesanan, checkout lewat WhatsApp, dan bayar dengan QRIS."><meta name="theme-color" content="#6F1D1B"><title>Keranjang | Exobucha</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="css/wa-order-forest.css">
+<!-- meta:start -->
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:site_name" content="Exobucha">
+<meta property="og:locale" content="id_ID">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Keranjang">
+<meta property="og:description" content="Keranjang belanja Exobucha: periksa pesanan, checkout lewat WhatsApp, dan bayar dengan QRIS.">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="noindex,follow">
+<!-- meta:end -->
+</head>
+<body>
+<!-- layout:header:start -->
+<a class="skip-link" href="#main">Lewati ke Konten Utama</a>
+<div class="topbar"><div class="container"><span>Segar, bersoda, dari kulit kopi.</span><span>Kombucha kulit kopi · Sukoharjo, Jawa Tengah</span></div></div>
+<header class="navbar"><div class="container nav-inner"><a class="brand" href="index.html"><img src="assets/logo-exobucha-kecil.webp" alt="" width="64" height="60"><span>EXOBUCHA</span></a><button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="primaryNav">☰</button><nav class="nav-links" id="primaryNav" aria-label="Navigasi utama"><a href="index.html">Beranda</a><a href="tentang.html">Tentang</a><a href="menu.html">Menu</a><a href="berita.html">Artikel</a><a href="kontak.html">Kontak</a><a class="nav-cart" href="keranjang.html">Keranjang<span class="nav-cart-count" hidden></span></a><a class="nav-track" href="cek-pesanan.html">Cek Pesanan</a><a class="nav-cta" href="kontak.html">Kontak Kami ↗</a></nav></div></header>
+<!-- layout:header:end -->
+<main id="main" tabindex="-1"><section class="page-hero"><div class="container"><div class="eyebrow">Belanja</div><h1>Keranjang &amp; <em>Pembayaran</em></h1><p>Periksa pesanan, kirim checkout ke WhatsApp, lalu bayar dengan QRIS setelah admin mengonfirmasi.</p></div></section>
+<section class="section"><div class="container wide-container"><div class="exo-two-way-grid">
+<aside class="menu-side" id="cartAnchor"><section class="cart-panel" id="cartPanel"><div class="cart-head"><div><div class="eyebrow">Belanja</div><h2>Keranjang <span class="cart-count" id="cartCount">0</span></h2></div></div><div id="cartItems"></div><div class="cart-total"><strong>Total Sementara</strong><strong id="cartTotal">Rp0</strong></div>
+<div class="exo-cart-addons"><label class="exo-addon-row"><input type="checkbox" id="promoSocial"><span><strong>Promo Follower (-Rp 1.000)</strong> · Follow @tobi.exobucha</span></label><div class="exo-delivery-row"><label for="deliveryMethod">Metode Pengiriman</label><select id="deliveryMethod"><option value="Kurir Gojek">Kurir Gojek</option><option value="Ambil di Tempat">Ambil di Tempat (Sukoharjo)</option></select></div></div>
+<details class="exo-policy-details"><summary>Info Pengiriman &amp; Ketentuan</summary><h4>Kebijakan Pengiriman &amp; Klaim</h4><ul>
+<li>Keaslian produk dan detail varian dikonfirmasi oleh admin sebelum pesanan disetujui.</li>
+<li>Produk dikemas menggunakan pelindung botol dan kardus sesuai kebutuhan pengiriman.</li>
+<li>Untuk menjaga kualitas minuman fermentasi berkarbonasi, pengiriman lokal/kurir instan lebih disarankan. Metode dan estimasi pengiriman dikonfirmasi admin.</li>
+<li>Jika botol diterima pecah atau bocor, segera hubungi admin dan sertakan foto kondisi paket serta video unboxing utuh sejak paket masih tersegel.</li>
+<li>Jangan membuka atau mengonsumsi produk jika segel rusak, botol bocor, atau kondisi produk meragukan.</li>
+</ul><h4>Pembayaran &amp; Pembatalan</h4><ul>
+<li>Pesanan diproses setelah pembayaran diterima. Untuk ambil di tempat, cara bayar dapat disepakati dengan admin.</li>
+<li>Setelah admin mengonfirmasi, stok ditahan untuk Anda. Jika belum dibayar sampai batas waktu di halaman <a href="cek-pesanan.html">Cek Pesanan</a>, pesanan dibatalkan otomatis.</li>
+<li>Ingin membatalkan? Hubungi admin sebelum pesanan dibayar dan diproses.</li>
+</ul></details>
+<div class="checkout-fields"><label>Nama Pemesan<input id="buyerName" type="text" placeholder="Nama lengkap"></label><label>Nomor WhatsApp<input id="buyerPhone" type="tel" placeholder="08xxxxxxxxxx"></label><label>Alamat pengiriman (opsional)<textarea id="buyerAddress" rows="2" placeholder="Alamat pengiriman"></textarea></label><label>Catatan (opsional)<textarea id="buyerNote" rows="2" placeholder="Catatan pesanan"></textarea></label><div class="exo-remember-bar"><label><input type="checkbox" id="rememberBuyer" checked> <span>Simpan data pemesan di perangkat ini</span></label><button type="button" class="exo-reset-btn" id="forgetBuyer">Reset</button></div></div>
+<div class="exo-pay-router"><h3>Metode Pembayaran</h3><div class="exo-pay-methods"><button type="button" class="exo-pay-btn active" data-pay="QRIS / E-Wallet">QRIS / E-Wallet</button><button type="button" class="exo-pay-btn" data-pay="Transfer Bank">Transfer Bank</button><button type="button" class="exo-pay-btn" data-pay="Tunai">Tunai</button></div><div id="payPanelQris" class="exo-pay-panel"><p style="margin:0;">Kode QRIS dinamis tersedia di bagian <strong>Bayar dengan QRIS</strong> di bawah setelah admin mengonfirmasi pesanan.</p></div><div id="payPanelBank" class="exo-pay-panel" hidden><p style="margin:0;">Transfer ke rekening resmi Exobucha (detail rekening dikirim admin lewat WhatsApp). Simpan bukti transfer untuk verifikasi.</p></div><div id="payPanelCash" class="exo-pay-panel" hidden><label for="cashTendered">Uang Tunai Dibayarkan (Rp)</label><input id="cashTendered" type="number" min="0" step="1000" placeholder="Contoh: 50000"><div class="exo-change-box"><span>Kembalian:</span><span id="cashChangeDue">Rp 0</span></div></div></div>
+<button class="btn exo-btn-forest" id="checkoutBtn" type="button" hidden>Checkout Melalui WhatsApp</button></section></aside>
+<aside class="exo-receipt-card" aria-label="Struk Digital"><div class="exo-receipt-head"><h3>Struk Digital</h3></div><div id="exo-receipt-capture"><pre class="exo-receipt-paper" id="liveReceiptPreview"></pre></div><div class="exo-receipt-actions"><button type="button" class="exo-btn-forest" id="sendWaReceiptBtn">Kirim Gambar Struk ke WhatsApp</button><button type="button" class="exo-btn-outline-forest" id="downloadReceiptBtn">Unduh Gambar Struk</button></div><p class="exo-toast" id="receiptToast" hidden></p></aside>
+</div></div></section>
+<section class="section pay-section" id="pembayaran"><div class="container"><div class="pay-card">
+<div class="pay-qr" id="qrisBox" style="text-align:center;"><img src="assets/qris-exobucha.jpeg" alt="QRIS Resmi Exobucha" style="max-width: 320px; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 4px 14px rgba(0,0,0,0.08); margin: 0 auto;"><div style="margin-top:12px;"><a class="btn exo-btn-forest" href="assets/qris-exobucha.jpeg" download="QRIS-Exobucha.jpeg" style="display:inline-block;width:auto;">Unduh QRIS</a></div></div>
+<div class="pay-text"><div class="eyebrow">Pembayaran</div><h2>Bayar dengan QRIS</h2>
+<p><strong>Penerima:</strong> EXOBUCHA, MAKANAN &amp; MINUMAN (NMID: ID1026651950507)</p>
+<p class="small"><strong>Catatan:</strong> Ini adalah QRIS statis. Mohon masukkan nominal total tagihan yang sudah dikonfirmasi admin secara manual saat memindai QRIS.</p>
+<ol><li>Kirim pesanan/gambar struk ke WhatsApp admin terlebih dahulu.</li><li>Tunggu admin mengonfirmasi ketersediaan dan total tagihan final (termasuk ongkir jika ada).</li><li>Buka aplikasi bank atau e-wallet, pilih <b>Scan QRIS</b>, lalu pindai kode ini (atau unduh gambar QRIS dan pilih dari galeri).</li><li>Masukkan nominal sesuai tagihan final dari admin, bayar, lalu kirim bukti pembayaran ke admin.</li></ol>
+<p class="small">Jangan membayar sebelum admin mengonfirmasi pesanan, dan pastikan nominal sama dengan tagihan dari admin. Pembayaran juga dapat dilakukan lewat transfer atau tunai.</p></div></div></div></section>
+</main>
+<!-- layout:footer:start -->
+<footer class="footer"><div class="container"><div class="footer-grid"><div><h3>EXOBUCHA</h3><p>Segar, bersoda, dari kulit kopi. Inovasi kombucha kulit kopi yang mengangkat potensi hasil samping kopi menjadi minuman dengan pengalaman rasa yang unik.</p></div><div><h3>Navigasi</h3><p><a href="tentang.html">Tentang Kami</a></p><p><a href="menu.html">Menu</a></p><p><a href="keranjang.html">Keranjang</a></p><p><a href="cek-pesanan.html">Cek Pesanan</a></p><p><a href="berita.html">Artikel Edukasi</a></p><p><a href="kontak.html">Kontak & Pemesanan</a></p><p><a href="search.html">Pencarian</a></p></div><div><h3>Alamat</h3><p>Jl. Ir. Soekarno No. 69, Dusun I, Madegondo, Kecamatan Grogol, Kabupaten Sukoharjo, Jawa Tengah 57273</p><p><a href="https://www.instagram.com/tobi.exobucha/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@tobi.exobucha" target="_blank" rel="noopener">TikTok</a></p><p><a href="kebijakan_privasi.html">Kebijakan Privasi</a> · <a href="syarat_ketentuan.html">Syarat & Ketentuan</a></p></div></div><div class="footer-bottom">© 2026 Exobucha. Seluruh hak cipta dilindungi.</div></div></footer>
+<!-- layout:footer:end -->
+<!-- scripts:start -->
+<script src="config.js" defer></script>
+<script src="js/data.js" defer></script>
+<script src="js/core.js" defer></script>
+<script src="js/api.js" defer></script>
+<script src="js/cart.js" defer></script>
+<script src="js/site.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" defer></script>
+<script src="js/wa-order-receipt.js" defer></script>
+<!-- scripts:end -->
+</body></html>
